@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MHUSIQ Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         line-height: 1.65; color: #1a1a1a; background: #fff;
+         max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  h2 { font-size: 1.25rem; margin-top: 2em; }
+  .meta { color: #555; margin-top: 0; }
+  a { color: #c2410c; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    .meta { color: #aaa; }
+    a { color: #fb923c; }
+  }
+</style>
+</head>
+<body>
+<h1>MHUSIQ Privacy Policy</h1>
+<p class="meta">Effective date: 19 December 2026<br>
+Developer: Mahdi Imran — contact:
+<a href="mailto:imlab7877@gmail.com">imlab7877@gmail.com</a></p>
+
+<p>MHUSIQ is a media player, download manager and web browser that runs on
+your device. It has <strong>no user account, no advertising, and no
+analytics or tracking SDKs</strong>. The developer does not operate a server
+that receives your data and does not collect, sell or share your personal
+information.</p>
+
+<h2>Data stored on your device only</h2>
+<p>The following never leaves your phone unless you yourself send it
+somewhere (for example by sharing a file, casting to your TV, or opening a
+web page):</p>
+<ul>
+  <li>Your music/video library index, playlists, favourites, playback
+      history and resume positions, equalizer and app settings.</li>
+  <li>Browser history, bookmarks, open tabs, cookies and site data, and any
+      userscripts ("extensions") you add. Private tabs use a separate
+      profile and are cleared when closed. You can clear browsing data in
+      the app.</li>
+  <li>Download list and history, including the URLs you downloaded from. If
+      a download needed cookies, server credentials (for example FTP or
+      WebDAV logins you entered) or a proxy, those values are stored on the
+      device so the download can resume.</li>
+  <li>Lyrics and subtitle files you download, and cached artwork and
+      thumbnails.</li>
+  <li>Folder access you grant through Android's folder picker (for example
+      for hidden folders or imported music folders). The grant is stored by
+      Android on your device; you can revoke it in Android settings.</li>
+  <li>A local crash log used for troubleshooting on the device; it is not
+      sent anywhere automatically.</li>
+</ul>
+<p>Android backup of app data is disabled, so app data is not uploaded to
+Google Drive backup. Uninstalling the app removes its stored data.</p>
+<p>If the optional "Detect copied links" setting is on, MHUSIQ checks the
+clipboard while the Downloads screen is open and offers to download a link
+you copied. The clipboard content is only read on your device for that
+offer; it is not stored or sent anywhere.</p>
+
+<h2>Network connections the app makes</h2>
+<p>MHUSIQ connects to the internet only for features you use:</p>
+<ol>
+  <li><strong>Addresses you enter or tap</strong> — streams, downloads,
+      FTP/WebDAV and home-network (LAN) servers, and web pages in the
+      built-in browser go directly from your phone to that server. That
+      server sees your IP address and whatever the request contains, under
+      its own privacy policy. Some connections may use plain HTTP if the
+      address you entered is <code>http://</code> (common for home-network
+      media servers); the browser shows whether a page is secure.</li>
+  <li><strong>Browser search</strong> — text you type in the browser address
+      bar that is not a web address is sent to Google Search
+      (<code>google.com</code>) to show results, under Google's privacy
+      policy.</li>
+  <li><strong>Lyrics lookup (LRCLIB)</strong> — when you open lyrics for a
+      track, the track title, artist, album and duration are sent to
+      <code>lrclib.net</code> to find synced lyrics. No account or
+      identifier is sent.</li>
+  <li><strong>Subtitle search (OpenSubtitles)</strong> — only if you use
+      it, with <strong>your own</strong> OpenSubtitles account and API key.
+      Your search text and credentials go to <code>opensubtitles.com</code>
+      over HTTPS; the password is stored encrypted on the device. The
+      developer never receives them.</li>
+  <li><strong>DNS-over-HTTPS (optional setting)</strong> — if enabled for
+      downloads, DNS queries go to the provider you choose (Cloudflare,
+      Google or AdGuard) instead of your network's DNS, under that
+      provider's privacy policy.</li>
+  <li><strong>Casting</strong> — DLNA/Chromecast discovery happens on your
+      local Wi-Fi. Chromecast uses Google Play services and the Google Cast
+      SDK under Google's privacy policy; the media is served from your phone
+      to your TV on your local network.</li>
+  <li><strong>Websites in the browser</strong> — pages you visit can set
+      cookies and collect data as in any browser, under each site's own
+      policy.</li>
+</ol>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Media access (audio/video)</strong> — to list and play your
+      library. Android's "selected photos/videos" partial access is
+      supported. On older Android versions, storage access is used for the
+      same purpose.</li>
+  <li><strong>Internet and network state</strong> — streaming, downloads,
+      the browser, and showing Wi-Fi/mobile-data status. If you enable
+      "Combine both networks", downloads can use Wi-Fi and mobile data
+      together.</li>
+  <li><strong>Notifications</strong> — playback and download progress
+      controls.</li>
+  <li><strong>Foreground service (media playback / data sync)</strong> —
+      music/video keeps playing and downloads keep running in the
+      background, with visible controls.</li>
+  <li><strong>Wi-Fi state / multicast</strong> — finding TVs
+      (DLNA/Chromecast) on your network.</li>
+  <li><strong>Vibrate</strong> — optional haptic feedback setting.</li>
+</ul>
+<p>MHUSIQ does <strong>not</strong> request location, contacts, camera,
+microphone, SMS, phone, or install-other-apps permissions.</p>
+
+<h2>Children</h2>
+<p>MHUSIQ is a general-purpose player/browser and is not directed at
+children. It contains no ads and collects no data from anyone, including
+children. Web content reachable through the browser or downloads is chosen
+by the user.</p>
+
+<h2>Your control / deletion</h2>
+<p>All app data is on your device: clear it from the app's settings,
+Android's app settings ("Clear storage"), or by uninstalling. There is no
+developer account or server copy to delete. For LRCLIB, OpenSubtitles,
+Google or websites you visited, contact those services about data they
+received.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted at this same
+address with a new effective date. Questions:
+<a href="mailto:imlab7877@gmail.com">imlab7877@gmail.com</a>.</p>
+</body>
+</html>
